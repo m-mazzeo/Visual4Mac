@@ -1,0 +1,2 @@
+#!/bin/bash
+DISPLAY=:1 $APP_COMMAND &
