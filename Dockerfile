@@ -1,4 +1,4 @@
-FROM alpine:3.20
+FROM --platform=linux/amd64 alpine:3.20
 
 # Install Xorg, VNC server, fonts, window manager
 RUN apk add --no-cache \
@@ -7,8 +7,8 @@ RUN apk add --no-cache \
     ttf-dejavu \
     tigervnc \
     openjdk8 \
-    stow
-
+    stow \
+    libc6-compat
 
 # Create a dedicated user
 RUN adduser -D VP4UML
