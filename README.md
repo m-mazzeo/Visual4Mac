@@ -22,9 +22,12 @@ All'interno della repository troverai i seguenti elementi principali:
 ## Avvio e uso
 
 1. Assicurati che Docker Desktop sia avviato.
-2. Esegui lo script bash fornito (lo script scarica Visual Paradigm, builda l'immagine e avvia il container). Lo script creerà anche la cartella `swap` se non esiste.
 
-3. Apri il client TurboVNC Viewer e connettiti all'indirizzo:
+2. Clona la repo con il seguente comando: `git clone https://github.com/m-mazzeo/Visual4Mac.git`
+
+3. Esegui lo script bash fornito con  il comando `./install_VP4UML.sh` (lo script scarica Visual Paradigm, builda l'immagine e avvia il container). Lo script creerà anche la cartella `realworkspace` se non esiste.
+
+4. Apri il client TurboVNC Viewer e connettiti all'indirizzo:
 
 ```
 localhost::5901
