@@ -25,7 +25,7 @@ All'interno della repository troverai i seguenti elementi principali:
 
 2. Clona la repo con il seguente comando: `git clone https://github.com/m-mazzeo/Visual4Mac.git`
 
-3. Esegui lo script bash fornito con  il comando `./install_VP4UML.sh` (lo script scarica Visual Paradigm, builda l'immagine e avvia il container). Lo script creerà anche la cartella `realworkspace` se non esiste.
+3. Esegui lo script bash fornito con  il comando `cd Visual4Mac/ && ./install_VP4UML.sh` (lo script scarica Visual Paradigm, builda l'immagine e avvia il container). Lo script creerà anche la cartella `realworkspace` se non esiste.
 
 4. Apri il client TurboVNC Viewer e connettiti all'indirizzo:
 
